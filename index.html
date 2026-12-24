@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اكتب قبل ما تطيح</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;700&family=Noto+Naskh+Arabic:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <span>النقاط <b id="score">0</b></span>
+    <span>المتتالية <b id="streak">0</b></span>
+    <span>المحاولات <b id="lives"></b></span>
+  </header>
+  <section id="field">
+    <div id="combo" aria-live="polite" hidden></div>
+    <div id="word" hidden><span id="text"></span></div>
+    <div id="panel">
+      <h1 id="title">اكتب قبل ما تطيح</h1>
+      <p id="message">اكتب الكلمة قبل أن تصل إلى الخط.</p>
+      <button id="start" type="button">ابدأ</button>
+    </div>
+  </section>
+  <input id="input" type="text" lang="ar" dir="rtl" autocomplete="off" autocorrect="off"
+         autocapitalize="off" spellcheck="false" aria-label="اكتب الكلمة" placeholder="اكتب هنا" disabled>
+</main>
+<script src="words.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
